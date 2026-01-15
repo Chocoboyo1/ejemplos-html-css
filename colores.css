@@ -1,0 +1,41 @@
+div{
+    width: 200px;
+    height: 200px;
+}
+
+
+/*palabra clave*/
+#aplicacolor1{
+    background-color: red;
+}
+
+/*hexadecimal*/
+#aplicacolor2{
+    background-color: #0a95b8;
+}
+
+/*RGB*/
+#aplicacolor3{
+    background-color: rgb(92, 222, 41);
+}
+
+/* HSL */
+#aplicacolor4{
+    background-color: hsl(250deg, 30%, 50%);
+}
+
+/*linear gradiente*/
+#aplicacolor5{
+    background: linear-gradient(90deg, blue, red);
+}
+
+#aplicacolor6{
+    background: radial-gradient( purple, blue, green, orange, yellow, red);
+}
+
+#imagencuadro{
+    width: 60%;
+    height: 85vh;
+
+    background: lightgreen  url(img/Creeper.jpeg) no-repeat center;
+}
